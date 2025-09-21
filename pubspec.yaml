@@ -1,0 +1,73 @@
+name: ecommerce_mobile_royz_admin
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^8.1.2
+  easy_localization: ^3.0.1
+  dio: ^5.3.2
+  shared_preferences: ^2.0.15
+  firebase_core: ^2.10.0
+  firebase_messaging: ^14.6.5
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+  cupertino_icons: ^1.0.8
+
+  fl_chart: ^0.64.0
+  image_picker: ^1.0.4
+  file_picker: ^10.1.0 
+  cached_network_image: ^3.2.3
+  shimmer: ^2.0.0
+  http: ^1.1.0
+  pdf: ^3.10.4
+  printing: ^5.11.0
+  path_provider: ^2.0.15
+  permission_handler: ^11.0.1
+  excel: ^4.0.6
+  rename: ^3.1.0
+  share_plus: ^7.2.1
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_launcher_icons: ^0.13.1
+
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/royz.png"
+  windows:
+    generate: true
+    image_path: "assets/images/royz.png"
+  macos:
+    generate: true
+    image_path: "assets/images/royz.png"
+
+flutter:
+  uses-material-design: true
+  generate: true
+  assets:
+    - assets/images/royz.png
+    - assets/
+    - lib/l10n/en.json
+    - lib/l10n/ar.json
+
+  fonts:
+    - family: Tajawal
+      fonts:
+        - asset: assets/fonts/Tajawal-Black.ttf
+        - asset: assets/fonts/Tajawal-Bold.ttf
+        - asset: assets/fonts/Tajawal-ExtraBold.ttf
+        - asset: assets/fonts/Tajawal-ExtraLight.ttf
+        - asset: assets/fonts/Tajawal-Light.ttf
+        - asset: assets/fonts/Tajawal-Medium.ttf
+        - asset: assets/fonts/Tajawal-Regular.ttf
